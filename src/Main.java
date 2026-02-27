@@ -44,10 +44,8 @@ public class Main {
             if (budget == 100) {
                 System.out.println("Вам хватит на " + parkingDay + " дней парковки");
             }
-
         }
         // задание 3.2
-
         System.out.println("Задание 3.2");
 
         int budget1 = 1500;
